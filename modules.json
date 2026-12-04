@@ -123,7 +123,11 @@
           "tr": "Sepetteki ürün adedi",
           "en": "Items in cart",
           "ar": "عدد المنتجات في السلة"
-        }
+        },
+        "logoimg": "",
+        "catbg": "var(--mxe-238b23, #1e7a1e)",
+        "catcolor": "var(--mxe-on, #ffffff)",
+        "favoriUrl": ""
       },
       "version": "1.1.0",
       "icon": "widgets",
@@ -413,7 +417,9 @@
           "en": "Clear filters",
           "ar": "مسح عوامل التصفية"
         },
-        "urlState": true
+        "urlState": true,
+        "favoriDugme": false,
+        "favcolor": "#e53935"
       },
       "version": "2.0.0",
       "icon": "storefront",
@@ -991,7 +997,8 @@
         "bgcolor": "var(--mx-site-surface, #ffffff)",
         "pillhover": "#2196f3",
         "border_radius": "24px",
-        "max": "1200px"
+        "max": "1200px",
+        "pillbg": "#ffffff"
       },
       "version": "1.0.1",
       "icon": "bolt",
@@ -1525,7 +1532,46 @@
         "keyframesSlideinFromTransform": {
           "tr": "\r\n        @keyframes slideIn {\r\n          from { transform: translateX(100%); opacity: 0; }\r\n          to { transform: translateX(0); opacity: 1; }\r\n        }\r\n      ",
           "en": "\r\n        @keyframes slideIn {\r\n          from { transform: translateX(100%); opacity: 0; }\r\n          to { transform: translateX(0); opacity: 1; }\r\n        }\r\n      "
-        }
+        },
+        "max": "1200px",
+        "baslik": "",
+        "para": "₺",
+        "urunlerUrl": "urunler",
+        "karsilastirDugme": false,
+        "karsilastirUrl": "",
+        "mxv_hata": {
+          "tr": "Favoriler hesabınızla eşitlenemedi. Liste bu cihazda duruyor.",
+          "en": "Favourites could not be synced with your account. The list is kept on this device."
+        },
+        "mxv_yogun": {
+          "tr": "Çok fazla istek gönderildi; eşitleme biraz sonra yeniden denenecek.",
+          "en": "Too many requests; syncing will be retried shortly."
+        },
+        "mxv_ag": {
+          "tr": "Bağlantı kurulamadı; favoriler şimdilik yalnız bu cihazda.",
+          "en": "Could not connect; favourites are on this device only for now."
+        },
+        "mxv_devre_disi": {
+          "tr": "Bu sitede hesap eşitlemesi etkin değil; favorileriniz yalnız bu cihazda saklanır.",
+          "en": "Account sync is not enabled on this site; your favourites are stored on this device only."
+        },
+        "mxv_misafir": {
+          "tr": "Giriş yaparsanız favorileriniz hesabınıza kaydedilir ve tüm cihazlarınızda görünür.",
+          "en": "Sign in to save your favourites to your account and see them on all your devices."
+        },
+        "mxv_esitlendi": {
+          "tr": "Favorileriniz hesabınızla eşitlendi.",
+          "en": "Your favourites are synced with your account."
+        },
+        "yuvarlak": "14px",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 64%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "uyari": "var(--mx-site-danger, #c62828)"
       },
       "veri": {
         "statik": true,
@@ -2676,7 +2722,9 @@
           "tr": "Güvenli alışveriş",
           "en": "Secure shopping",
           "ar": "تسوق آمن"
-        }
+        },
+        "kuponAlani": false,
+        "demoKuponlar": ""
       },
       "data": [],
       "category": "e-commerce",
@@ -5397,7 +5445,12 @@
           "tr": "Bu ürün için açıklama eklenmemiş.",
           "en": "No description added for this product.",
           "ar": "لم تتم إضافة وصف لهذا المنتج."
-        }
+        },
+        "favoriDugme": false,
+        "karsilastirDugme": false,
+        "karsilastirUrl": "",
+        "fiyatAlarmDugme": false,
+        "favcolor": "#e53935"
       },
       "data": [],
       "veri": {
@@ -5409,6 +5462,559 @@
       "path": "eticaret-urun-detay",
       "local": "body",
       "index": 36
+    },
+    {
+      "name": "Beden Tablosu",
+      "path": "eticaret-beden-tablosu",
+      "local": "body",
+      "category": "e-commerce",
+      "id": "c7jkke",
+      "desing": {
+        "max": "1200px",
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "surfacecolor": "var(--mx-site-surface, color-mix(in srgb, var(--mx-site-text, #1b1b1b) 4%, var(--mx-site-bg, #ffffff)))",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "activecolor": "var(--mx-site-primary, #2563eb)",
+        "activebg": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 12%, var(--mx-site-bg, #ffffff))",
+        "activetext": "var(--mx-site-primary-contrast, #ffffff)",
+        "varsayilanBirim": "cm",
+        "birimAnahtari": true,
+        "bedenAraligi": true,
+        "bedenBul": true,
+        "gorunum": "bolum",
+        "title": {
+          "tr": "Beden tablosu",
+          "en": "Size chart",
+          "ar": "جدول المقاسات"
+        },
+        "description": {
+          "tr": "Ölçüler vücut ölçüsüdür. İki beden arasında kalırsanız rahat kalıp için büyük bedeni seçin.",
+          "en": "Measurements are body measurements. If you are between two sizes, choose the larger one for a relaxed fit.",
+          "ar": "القياسات هي قياسات الجسم. إذا كنت بين مقاسين فاختر المقاس الأكبر للحصول على قصّة مريحة."
+        },
+        "openText": {
+          "tr": "Beden tablosunu göster",
+          "en": "Show size chart",
+          "ar": "عرض جدول المقاسات"
+        },
+        "sizeCol": {
+          "tr": "Beden",
+          "en": "Size",
+          "ar": "المقاس"
+        },
+        "tabsLabel": {
+          "tr": "Ürün tipi",
+          "en": "Garment type",
+          "ar": "نوع القطعة"
+        },
+        "unitLabel": {
+          "tr": "Ölçü birimi",
+          "en": "Unit",
+          "ar": "وحدة القياس"
+        },
+        "cmText": {
+          "tr": "cm",
+          "en": "cm",
+          "ar": "سم"
+        },
+        "inText": {
+          "tr": "inç",
+          "en": "in",
+          "ar": "إنش"
+        },
+        "rangeText": {
+          "tr": "Bu üründe bulunan bedenler:",
+          "en": "Sizes available for this product:",
+          "ar": "المقاسات المتوفرة لهذا المنتج:"
+        },
+        "scrollLabel": {
+          "tr": "Beden tablosu, yatay kaydırılabilir",
+          "en": "Size chart, scrolls horizontally",
+          "ar": "جدول المقاسات، قابل للتمرير أفقيًا"
+        },
+        "finderTitle": {
+          "tr": "Bedenimi bul",
+          "en": "Find my size",
+          "ar": "اعثر على مقاسي"
+        },
+        "finderLabel": {
+          "tr": "Ölçünüz",
+          "en": "Your measurement",
+          "ar": "قياسك"
+        },
+        "finderBtn": {
+          "tr": "Bedeni öner",
+          "en": "Suggest size",
+          "ar": "اقترح المقاس"
+        },
+        "finderResult": {
+          "tr": "Önerilen beden:",
+          "en": "Suggested size:",
+          "ar": "المقاس المقترح:"
+        },
+        "finderNone": {
+          "tr": "Bu ölçü tablonun dışında; mağazamıza danışın.",
+          "en": "This measurement is outside the chart; please contact us.",
+          "ar": "هذا القياس خارج الجدول؛ يرجى التواصل معنا."
+        },
+        "finderEmpty": {
+          "tr": "Lütfen ölçünüzü girin.",
+          "en": "Please enter your measurement.",
+          "ar": "يرجى إدخال قياسك."
+        },
+        "measureTitle": {
+          "tr": "Nasıl ölçülür?",
+          "en": "How to measure",
+          "ar": "كيف تقيس؟"
+        },
+        "note": {
+          "tr": "Ölçüler ±2 cm farklılık gösterebilir. Tadilat için mağazamıza danışabilirsiniz.",
+          "en": "Measurements may vary by ±2 cm. Ask us about alterations.",
+          "ar": "قد تختلف القياسات بمقدار ±2 سم. يمكنك سؤالنا عن التعديلات."
+        }
+      },
+      "data": {
+        "kategoriTip": {},
+        "tablolar": {
+          "ust": {
+            "ad": {
+              "tr": "Üst giyim",
+              "en": "Tops",
+              "ar": "الملابس العلوية"
+            },
+            "bul": "gogus",
+            "olculer": [
+              {
+                "anahtar": "numara",
+                "tip": "metin",
+                "ad": {
+                  "tr": "TR / EU",
+                  "en": "TR / EU",
+                  "ar": "TR / EU"
+                }
+              },
+              {
+                "anahtar": "gogus",
+                "ad": {
+                  "tr": "Göğüs",
+                  "en": "Chest",
+                  "ar": "الصدر"
+                },
+                "nasil": {
+                  "tr": "Mezura koltuk altından, göğsün en geniş yerinden yere paralel geçer.",
+                  "en": "Run the tape under the arms around the fullest part of the chest, parallel to the floor.",
+                  "ar": "مرّر الشريط تحت الإبطين حول أعرض جزء من الصدر بشكل موازٍ للأرض."
+                }
+              },
+              {
+                "anahtar": "bel",
+                "ad": {
+                  "tr": "Bel",
+                  "en": "Waist",
+                  "ar": "الخصر"
+                },
+                "nasil": {
+                  "tr": "Belin en ince yerinden, mezurayı sıkmadan ölçün.",
+                  "en": "Measure around the narrowest part of the waist without pulling the tape tight.",
+                  "ar": "قِس حول أنحف جزء من الخصر دون شد الشريط."
+                }
+              },
+              {
+                "anahtar": "kol",
+                "ad": {
+                  "tr": "Kol boyu",
+                  "en": "Sleeve length",
+                  "ar": "طول الكم"
+                },
+                "nasil": {
+                  "tr": "Omuz ucundan bileğe kadar, kol hafif bükülüyken ölçün.",
+                  "en": "Measure from the shoulder point to the wrist with the arm slightly bent.",
+                  "ar": "قِس من طرف الكتف إلى المعصم والذراع مثنية قليلًا."
+                }
+              }
+            ],
+            "satirlar": [
+              {
+                "beden": "XS",
+                "numara": "34",
+                "gogus": [
+                  80,
+                  84
+                ],
+                "bel": [
+                  64,
+                  68
+                ],
+                "kol": 59
+              },
+              {
+                "beden": "S",
+                "numara": "36",
+                "gogus": [
+                  84,
+                  88
+                ],
+                "bel": [
+                  68,
+                  72
+                ],
+                "kol": 60
+              },
+              {
+                "beden": "M",
+                "numara": "38",
+                "gogus": [
+                  88,
+                  94
+                ],
+                "bel": [
+                  72,
+                  78
+                ],
+                "kol": 61
+              },
+              {
+                "beden": "L",
+                "numara": "40",
+                "gogus": [
+                  94,
+                  100
+                ],
+                "bel": [
+                  78,
+                  84
+                ],
+                "kol": 62
+              },
+              {
+                "beden": "XL",
+                "numara": "42",
+                "gogus": [
+                  100,
+                  106
+                ],
+                "bel": [
+                  84,
+                  90
+                ],
+                "kol": 63
+              },
+              {
+                "beden": "XXL",
+                "numara": "44",
+                "gogus": [
+                  106,
+                  112
+                ],
+                "bel": [
+                  90,
+                  96
+                ],
+                "kol": 64
+              }
+            ]
+          },
+          "alt": {
+            "ad": {
+              "tr": "Alt giyim",
+              "en": "Bottoms",
+              "ar": "الملابس السفلية"
+            },
+            "bul": "bel",
+            "olculer": [
+              {
+                "anahtar": "numara",
+                "tip": "metin",
+                "ad": {
+                  "tr": "TR / EU",
+                  "en": "TR / EU",
+                  "ar": "TR / EU"
+                }
+              },
+              {
+                "anahtar": "bel",
+                "ad": {
+                  "tr": "Bel",
+                  "en": "Waist",
+                  "ar": "الخصر"
+                },
+                "nasil": {
+                  "tr": "Belin en ince yerinden, mezurayı sıkmadan ölçün.",
+                  "en": "Measure around the narrowest part of the waist without pulling the tape tight.",
+                  "ar": "قِس حول أنحف جزء من الخصر دون شد الشريط."
+                }
+              },
+              {
+                "anahtar": "basen",
+                "ad": {
+                  "tr": "Basen",
+                  "en": "Hips",
+                  "ar": "الورك"
+                },
+                "nasil": {
+                  "tr": "Ayaklar bitişikken kalçanın en geniş yerinden ölçün.",
+                  "en": "With feet together, measure around the fullest part of the hips.",
+                  "ar": "مع ضم القدمين، قِس حول أعرض جزء من الوركين."
+                }
+              },
+              {
+                "anahtar": "icbacak",
+                "ad": {
+                  "tr": "İç bacak",
+                  "en": "Inseam",
+                  "ar": "طول الساق الداخلي"
+                },
+                "nasil": {
+                  "tr": "Kasıktan ayak bileğine kadar bacağın iç tarafından ölçün.",
+                  "en": "Measure along the inside of the leg from the crotch to the ankle.",
+                  "ar": "قِس على طول الجانب الداخلي للساق من المنشعب إلى الكاحل."
+                }
+              }
+            ],
+            "satirlar": [
+              {
+                "beden": "XS",
+                "numara": "34",
+                "bel": [
+                  62,
+                  66
+                ],
+                "basen": [
+                  86,
+                  90
+                ],
+                "icbacak": 76
+              },
+              {
+                "beden": "S",
+                "numara": "36",
+                "bel": [
+                  66,
+                  70
+                ],
+                "basen": [
+                  90,
+                  94
+                ],
+                "icbacak": 77
+              },
+              {
+                "beden": "M",
+                "numara": "38",
+                "bel": [
+                  70,
+                  76
+                ],
+                "basen": [
+                  94,
+                  100
+                ],
+                "icbacak": 78
+              },
+              {
+                "beden": "L",
+                "numara": "40",
+                "bel": [
+                  76,
+                  82
+                ],
+                "basen": [
+                  100,
+                  106
+                ],
+                "icbacak": 79
+              },
+              {
+                "beden": "XL",
+                "numara": "42",
+                "bel": [
+                  82,
+                  88
+                ],
+                "basen": [
+                  106,
+                  112
+                ],
+                "icbacak": 80
+              },
+              {
+                "beden": "XXL",
+                "numara": "44",
+                "bel": [
+                  88,
+                  94
+                ],
+                "basen": [
+                  112,
+                  118
+                ],
+                "icbacak": 81
+              }
+            ]
+          },
+          "elbise": {
+            "ad": {
+              "tr": "Elbise",
+              "en": "Dresses",
+              "ar": "الفساتين"
+            },
+            "bul": "gogus",
+            "olculer": [
+              {
+                "anahtar": "numara",
+                "tip": "metin",
+                "ad": {
+                  "tr": "TR / EU",
+                  "en": "TR / EU",
+                  "ar": "TR / EU"
+                }
+              },
+              {
+                "anahtar": "gogus",
+                "ad": {
+                  "tr": "Göğüs",
+                  "en": "Bust",
+                  "ar": "الصدر"
+                },
+                "nasil": {
+                  "tr": "Mezura koltuk altından, göğsün en geniş yerinden yere paralel geçer.",
+                  "en": "Run the tape under the arms around the fullest part of the bust, parallel to the floor.",
+                  "ar": "مرّر الشريط تحت الإبطين حول أعرض جزء من الصدر بشكل موازٍ للأرض."
+                }
+              },
+              {
+                "anahtar": "bel",
+                "ad": {
+                  "tr": "Bel",
+                  "en": "Waist",
+                  "ar": "الخصر"
+                },
+                "nasil": {
+                  "tr": "Belin en ince yerinden, mezurayı sıkmadan ölçün.",
+                  "en": "Measure around the narrowest part of the waist without pulling the tape tight.",
+                  "ar": "قِس حول أنحف جزء من الخصر دون شد الشريط."
+                }
+              },
+              {
+                "anahtar": "basen",
+                "ad": {
+                  "tr": "Basen",
+                  "en": "Hips",
+                  "ar": "الورك"
+                },
+                "nasil": {
+                  "tr": "Ayaklar bitişikken kalçanın en geniş yerinden ölçün.",
+                  "en": "With feet together, measure around the fullest part of the hips.",
+                  "ar": "مع ضم القدمين، قِس حول أعرض جزء من الوركين."
+                }
+              }
+            ],
+            "satirlar": [
+              {
+                "beden": "XS",
+                "numara": "34",
+                "gogus": [
+                  80,
+                  84
+                ],
+                "bel": [
+                  62,
+                  66
+                ],
+                "basen": [
+                  86,
+                  90
+                ]
+              },
+              {
+                "beden": "S",
+                "numara": "36",
+                "gogus": [
+                  84,
+                  88
+                ],
+                "bel": [
+                  66,
+                  70
+                ],
+                "basen": [
+                  90,
+                  94
+                ]
+              },
+              {
+                "beden": "M",
+                "numara": "38",
+                "gogus": [
+                  88,
+                  94
+                ],
+                "bel": [
+                  70,
+                  76
+                ],
+                "basen": [
+                  94,
+                  100
+                ]
+              },
+              {
+                "beden": "L",
+                "numara": "40",
+                "gogus": [
+                  94,
+                  100
+                ],
+                "bel": [
+                  76,
+                  82
+                ],
+                "basen": [
+                  100,
+                  106
+                ]
+              },
+              {
+                "beden": "XL",
+                "numara": "42",
+                "gogus": [
+                  100,
+                  106
+                ],
+                "bel": [
+                  82,
+                  88
+                ],
+                "basen": [
+                  106,
+                  112
+                ]
+              },
+              {
+                "beden": "XXL",
+                "numara": "44",
+                "gogus": [
+                  106,
+                  112
+                ],
+                "bel": [
+                  88,
+                  94
+                ],
+                "basen": [
+                  112,
+                  118
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "version": "1.0.0",
+      "icon": "straighten",
+      "index": 37
     }
   ]
 }

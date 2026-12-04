@@ -38,21 +38,20 @@
   <link rel="preload" href="/src/fonts/open-sans/open-sans-latin-ext-400-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/src/fonts/open-sans/open-sans-latin-ext-500-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/src/fonts/open-sans/open-sans-latin-ext-700-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/src/fonts/open-sans.css?v=n4v42" />
-  <link rel="stylesheet" href="/src/fonts/playfair-display.css?v=n4v42" />
-  <link rel="stylesheet" href="/src/fonts/ibm-plex-sans-arabic.css?v=n4v42" />
-  <link rel="stylesheet" href="/src/fonts/noto-kufi-arabic.css?v=n4v42" />
-  <link rel="stylesheet" href="/src/rubik.css?v=n4v42" />
-  <link rel="stylesheet" href="/src/css.css?v=n4v42" />
-  <link rel="stylesheet" href="/src/mx-ds.css?v=n4v42" />
+  <link rel="stylesheet" href="/src/fonts/open-sans.css?v=494eb59d" />
+  <link rel="stylesheet" href="/src/fonts/playfair-display.css?v=028a4b88" />
+  <link rel="stylesheet" href="/src/fonts/ibm-plex-sans-arabic.css?v=f0305d2e" />
+  <link rel="stylesheet" href="/src/fonts/noto-kufi-arabic.css?v=af58488b" />
+  <link rel="stylesheet" href="/src/rubik.css?v=d8bf8876" />
+  <link rel="stylesheet" href="/src/css.css?v=01bc1344" />
+  <link rel="stylesheet" href="/src/mx-ds.css?v=33d83fcb" />
   
-  <link rel="stylesheet" href="/src/mx-ui.css?v=n4v42" />
-  <link rel="preload" href="/src/material-symbols-outlined.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/src/material-symbols-outlined.css?v=n4v42" />
+  <link rel="stylesheet" href="/src/mx-ui.css?v=1e0459e3" />
+  <link rel="stylesheet" href="/src/material-symbols-outlined.css?v=627a4927" />
   
-  <link rel="stylesheet" href="/src/cookie.css?v=n4v42" />
-  <link rel="stylesheet" href="/src/swiper-bundle.min.css?v=n4v42" />
-  <link rel="shortcut icon" href="/img/icon.png?v=n4v42" type="image/png" />
+  <link rel="stylesheet" href="/src/cookie.css?v=6c3fbe06" />
+  <link rel="stylesheet" href="/src/swiper-bundle.min.css?v=ca16ef6e" />
+  <link rel="shortcut icon" href="/img/icon.png?v=248e5545" type="image/png" />
   <link rel="apple-touch-icon" href="/img/icon.png" />
   <script type="application/ld+json">
 {
@@ -98,7 +97,7 @@
         "@type": "ImageObject",
         "url": "https://moda-3.webyapar.com/img/logo.png"
       },
-      "dateModified": "2026-11-12T07:36:35.366Z",
+      "dateModified": "2026-12-03T21:51:25.860Z",
       "breadcrumb": {
         "@id": "https://moda-3.webyapar.com/tr/odeme/#breadcrumb"
       }
@@ -125,7 +124,8 @@
 }
 </script>
   
-<link rel="stylesheet" href="style.css?v=n4v42">
+  <meta name="mx-cerez-simge" content="gizle" />
+<link rel="stylesheet" href="style.css?v=50c4fad9">
 </head>
 
 <body>
@@ -147,14 +147,20 @@
       }
     })();
   </script>
-  <div id="header"><div class="h0000-db" id="db-e3db01" role="region" aria-label="Demo site uyarısı" data-tone="info" style="--db-bg:var(--mx-site-text, #1b1b1b);--db-fg:var(--mx-site-bg, #ffffff)">
-  <span class="material-symbols-outlined h0000-db-icon" aria-hidden="true">info</span>
-  <p class="h0000-db-text">Bu bir demo sitedir — içerik kurgusaldır, ödeme alınmaz</p>
-  <a class="h0000-db-cta" href="https://webyapar.com/temalar" target="_blank" rel="noopener noreferrer">
-    <span>Bu temayı iste</span><span class="mx-visually-hidden"> (yeni sekmede açılır)</span>
-    <span class="material-symbols-outlined mx-flip h0000-db-arrow" aria-hidden="true">arrow_forward</span>
-  </a>
-  
+  <div id="header"><div class="h0000-db" id="db-e3db01" data-tone="info" style="--db-bg:var(--mx-site-text, #1b1b1b);--db-fg:var(--mx-site-bg, #ffffff)" hidden>
+  <div class="h0000-db-kutu" role="dialog" aria-modal="true" aria-labelledby="db-e3db01-b" aria-describedby="db-e3db01-m" aria-label="Demo site uyarısı">
+    <span class="material-symbols-outlined h0000-db-icon" aria-hidden="true">info</span>
+    <p class="h0000-db-baslik" id="db-e3db01-b">Demo site</p>
+    <p class="h0000-db-text" id="db-e3db01-m">Bu bir demo sitedir — içerik kurgusaldır, ödeme alınmaz</p>
+    <div class="h0000-db-eylem">
+      <button type="button" class="h0000-db-ok" data-db-ok>Anladım</button>
+      <a class="h0000-db-cta" href="https://webyapar.com/temalar" target="_blank" rel="noopener noreferrer">
+        <span>Bu temayı iste</span><span class="mx-visually-hidden"> (yeni sekmede açılır)</span>
+        <span class="material-symbols-outlined mx-flip h0000-db-arrow" aria-hidden="true">arrow_forward</span>
+      </a>
+      
+    </div>
+  </div>
 </div>
 <script defer src="https://webyapar.com/api/portal/tema-hata.js"></script>
 
@@ -165,65 +171,84 @@
     if (!kok) {
       return;
     }
-    var itilenler = [];
-    var gorulen = [];
+    var ANAHTAR = "mx-demo-onay";
+    var CEREZ = "mx_demo_onay";
 
-    function ustaTasi() {
-      var govde = document.body;
-      if (!govde || kok.parentNode === govde) {
+    function webyaparMi(host) {
+      host = String(host || "").toLowerCase();
+      return host === "webyapar.com" || host === "www.webyapar.com";
+    }
+    function hostAl(adres) {
+      try { return new URL(adres).hostname; } catch (e) { return ""; }
+    }
+    function webyaparIcinde() {
+      if (webyaparMi(location.hostname)) {
+        return true;
+      }
+      var cercevede = false;
+      try { cercevede = window.self !== window.top; } catch (e) { cercevede = true; }
+      if (!cercevede) {
+        return false;
+      }
+      var atalar = location.ancestorOrigins;
+      if (atalar && atalar.length) {
+        for (var i = 0; i < atalar.length; i++) {
+          if (webyaparMi(hostAl(atalar[i]))) { return true; }
+        }
+      }
+      return webyaparMi(hostAl(document.referrer));
+    }
+    function onayliMi() {
+      try { if (localStorage.getItem(ANAHTAR) === "1") { return true; } } catch (e) {}
+      return document.cookie.split(/;\s*/).indexOf(CEREZ + "=1") !== -1;
+    }
+    function onayla() {
+      try { localStorage.setItem(ANAHTAR, "1"); } catch (e) {}
+      var alan = /(^|\.)webyapar\.com$/i.test(location.hostname) ? "; domain=.webyapar.com" : "";
+      document.cookie = CEREZ + "=1; max-age=31536000; path=/; SameSite=Lax" + alan + (location.protocol === "https:" ? "; Secure" : "");
+    }
+
+    if (webyaparIcinde() || onayliMi()) {
+      kok.parentNode.removeChild(kok);
+      return;
+    }
+
+    var ok = kok.querySelector("[data-db-ok]");
+    var onceki = document.activeElement;
+    if (document.body && kok.parentNode !== document.body) {
+      document.body.appendChild(kok);
+    }
+    kok.hidden = false;
+    var eskiTasma = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = "hidden";
+
+    function kapat() {
+      onayla();
+      document.documentElement.style.overflow = eskiTasma;
+      document.removeEventListener("keydown", tus, true);
+      if (kok.parentNode) { kok.parentNode.removeChild(kok); }
+      if (onceki && onceki.focus) { try { onceki.focus(); } catch (e) {} }
+    }
+    function tus(e) {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        kapat();
         return;
       }
-      var ilk = document.getElementById("header");
-      if (ilk && ilk.parentNode === govde) {
-        govde.insertBefore(kok, ilk);
-      } else {
-        govde.insertBefore(kok, govde.firstChild);
+      if (e.key !== "Tab") {
+        return;
       }
+      var odak = kok.querySelectorAll("button, a[href]");
+      if (!odak.length) { return; }
+      var ilk = odak[0], son = odak[odak.length - 1];
+      if (e.shiftKey && document.activeElement === ilk) { e.preventDefault(); son.focus(); }
+      else if (!e.shiftKey && document.activeElement === son) { e.preventDefault(); ilk.focus(); }
     }
-
-    function adayMi(el) {
-      if (el === kok || kok.contains(el) || el.nodeType !== 1) {
-        return false;
-      }
-      var cs = window.getComputedStyle(el);
-      if ((cs.position !== "fixed" && cs.position !== "sticky") || cs.display === "none") {
-        return false;
-      }
-      
-      return parseFloat(cs.top) === 0 && el.offsetHeight > 0 && el.offsetHeight <= 200;
+    if (ok) {
+      ok.addEventListener("click", kapat);
+      setTimeout(function () { ok.focus(); }, 50);
     }
-
-    function it() {
-      var h = kok.offsetHeight;
-      document.documentElement.style.setProperty("--mx-demo-bandi-h", h + "px");
-      var liste = document.querySelectorAll("#header *, body > *");
-      for (var i = 0; i < liste.length; i++) {
-        var el = liste[i];
-        if (gorulen.indexOf(el) !== -1) {
-          continue;
-        }
-        if (adayMi(el)) {
-          gorulen.push(el);
-          itilenler.push(el);
-        }
-      }
-      for (var j = 0; j < itilenler.length; j++) {
-        itilenler[j].style.top = h + "px";
-      }
-    }
-
-    ustaTasi();
-    it();
-    window.addEventListener("load", function () {
-      ustaTasi();
-      it();
-      setTimeout(it, 400);
-      setTimeout(it, 1500);
-    });
-    window.addEventListener("resize", it);
-    if (window.ResizeObserver) {
-      new window.ResizeObserver(it).observe(kok);
-    }
+    document.addEventListener("keydown", tus, true);
   })();
 </script>
 <header class="h0001-site-header">
@@ -242,10 +267,10 @@
   <div class="h0001-middle-bar">
     <div class="h0001-container h0001-middle-container">
       <a href="/tr/" class="h0001-logo-link" aria-label="Yün Studio">
-        <img src="/img/logo-ust.png?v=zvbe1" alt="Yün Studio Logo" class="h0001-logo" loading="lazy" />
+        <img src="/img/logo-ust.png?v=6cfa6d4f" alt="Yün Studio Logo" class="h0001-logo" loading="lazy" />
       </a>
 
-      <div class="h0001-search-box">
+      <div class="h0001-search-box" data-mx-arama="[[&quot;Çanta ve aksesuar&quot;,&quot;/tr/aksesuar/&quot;],[&quot;Dış giyim&quot;,&quot;/tr/dis-giyim/&quot;],[&quot;Giyim&quot;,&quot;/tr/giyim/&quot;],[&quot;Terzi tadilat hizmeti&quot;,&quot;/tr/terzi-tadilat-hizmeti/&quot;],[&quot;Hediye seti: deri çanta + ipek şal&quot;,&quot;/tr/canta-sal-hediye-seti/&quot;],[&quot;Keten yaz kombini (gömlek + elbise)&quot;,&quot;/tr/keten-yaz-kombini/&quot;],[&quot;Deri omuz çantası&quot;,&quot;/tr/deri-omuz-cantasi/&quot;],[&quot;İpek şal&quot;,&quot;/tr/ipek-sal/&quot;],[&quot;Yün palto&quot;,&quot;/tr/yun-palto/&quot;],[&quot;Denim ceket&quot;,&quot;/tr/denim-ceket/&quot;],[&quot;Midi elbise&quot;,&quot;/tr/midi-elbise/&quot;],[&quot;Keten gömlek&quot;,&quot;/tr/keten-gomlek/&quot;]]" data-mx-arama-yok="Sonuç bulunamadı">
         <span class="material-symbols-outlined h0001-search-icon" aria-hidden="true"
           >search</span
         >
@@ -254,12 +279,6 @@
       </div>
 
       <div class="h0001-user-buttons">
-        <button>
-          <span class="material-symbols-outlined h0001-icon-favori" aria-hidden="true"
-            >favorite</span
-          >
-          Favoriler
-        </button>
         <button type="button" onclick="window.location.href='/tr/sepetim/'">
           <span class="material-symbols-outlined h0001-icon-sepet" aria-hidden="true"
             >shopping_cart</span
@@ -267,21 +286,9 @@
           Sepet
           <span class="h0001-mxbadge" data-mx-sepet-sayi data-mx-bos="1" aria-label="Sepetteki ürün adedi">0</span>
         </button>
-        <button type="button" data-mx-uye-goster="misafir" onclick="window.location.href='/tr/login/'">
-          <span class="material-symbols-outlined h0001-icon-giris" aria-hidden="true"
-            >person</span
-          >
-          Giriş
-        </button>
-        <button type="button" data-mx-uye-goster="giris" style="display: none" onclick="window.location.href='/tr/hesabim/'">
-          <span class="material-symbols-outlined h0001-icon-giris" aria-hidden="true"
-            >manage_accounts</span
-          >
-          Hesabım
-        </button>
-        <button type="button" class="h0001-mxcikis" data-mx-uye-goster="giris" data-mx-cikis style="display: none" aria-label="Çıkış yap" title="Çıkış yap">
-          <span class="material-symbols-outlined" aria-hidden="true">logout</span>
-        </button>
+        
+        
+        
       </div>
     </div>
   </div>
@@ -291,13 +298,13 @@
     <div class="h0001-container h0001-nav-container">
       <div class="h0001-category-wrapper">
         <div class="h0001-cat-btn-wrapper">
-          <button class="h0001-cat-btn">
+          <button type="button" class="h0001-cat-btn" aria-expanded="false" data-mx-kat-dugme onclick="this.setAttribute('aria-expanded',this.getAttribute('aria-expanded')==='true'?'false':'true')">
             <span class="material-symbols-outlined" aria-hidden="true">grid_view</span> Tüm Kategoriler
           </button>
           <div class="h0001-cat-dropdown">
             <ul>
               <li><a href="/tr/giyim/">Giyim</a></li><li><a href="/tr/dis-giyim/">Dış giyim</a></li><li><a href="/tr/aksesuar/">Çanta ve aksesuar</a></li>
-              <li class="h0001-view-all"><button>+ Tümü</button></li>
+              <li class="h0001-view-all"><button type="button" onclick="window.location.href='/tr/urunler/'">+ Tümü</button></li>
             </ul>
           </div>
         </div>
@@ -335,18 +342,15 @@
     }
   });
 </script>
-</div>
-  <div id="content"><section class="b0000-od" id="od-8deitq" aria-labelledby="od-h-8deitq" data-od-root>
+<script>(function(){function n(s){return String(s||'').toLocaleLowerCase('tr').replace(/\u0131/g,'i').normalize('NFD').replace(/[\u0300-\u036f]/g,'');}function b(k){if(k.getAttribute('data-mx-arama-bagli'))return;k.setAttribute('data-mx-arama-bagli','1');var i=k.querySelector('input'),d=k.querySelector('button');if(!i)return;var v=[];try{v=JSON.parse(k.getAttribute('data-mx-arama')||'[]');}catch(e){v=[];}var u=document.createElement('ul');u.hidden=true;u.setAttribute('aria-live','polite');u.style.cssText='position:absolute;top:100%;left:0;right:0;z-index:1000;margin:6px 0 0;padding:6px 0;list-style:none;background:#fff;color:#1b1b1b;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.18);max-height:320px;overflow:auto;text-align:start;font-size:14px;line-height:1.4';if(getComputedStyle(k).position==='static')k.style.position='relative';k.appendChild(u);function c(){u.hidden=true;u.textContent='';}function a(e){if(e)e.preventDefault();var q=n(i.value).trim();if(!q){c();i.focus();return;}var r=[];for(var j=0;j<v.length&&r.length<8;j++){if(n(v[j][0]).indexOf(q)>=0)r.push(v[j]);}u.textContent='';if(!r.length){var l=document.createElement('li');l.textContent=k.getAttribute('data-mx-arama-yok')||'-';l.style.cssText='padding:8px 14px;opacity:.75';u.appendChild(l);}r.forEach(function(x){var l=document.createElement('li'),h=document.createElement('a');h.href=x[1];h.textContent=x[0];h.style.cssText='display:block;padding:8px 14px;color:inherit;text-decoration:none';l.appendChild(h);u.appendChild(l);});u.hidden=false;}if(d)d.addEventListener('click',a);i.addEventListener('keydown',function(e){if(e.key==='Enter')a(e);else if(e.key==='Escape')c();});if(k.tagName==='FORM')k.addEventListener('submit',a);document.addEventListener('click',function(e){if(!k.contains(e.target))c();});}var s=document.querySelectorAll('[data-mx-arama]');for(var j=0;j<s.length;j++)b(s[j]);})();</script><script>document.addEventListener('click',function(e){var b=document.querySelectorAll('[data-mx-kat-dugme][aria-expanded="true"]');for(var i=0;i<b.length;i++){if(!b[i].parentNode.contains(e.target))b[i].setAttribute('aria-expanded','false');}});</script></div>
+  <div id="content"><section class="b0000-od" id="od-8deitq" aria-labelledby="od-h-8deitq" data-od-root data-mx-kampanyalar="[]" data-mx-teslim="null" data-mx-vergi="null">
   <div class="b0000-od-wrap">
     <div class="b0000-od-banner" role="note">
       <span class="b0000-od-badge">DEMO</span>
       <p class="b0000-od-bannertext">Gerçek ödeme alınmaz. Bu sayfa yalnızca ödeme akışını denemek içindir; kart bilgileri saklanmaz ve hiçbir yere gönderilmez.</p>
     </div>
 
-    <h1 class="b0000-od-title" id="od-h-8deitq">
-      <span class="material-symbols-outlined" aria-hidden="true">lock</span>
-      <span>Ödeme</span>
-    </h1>
+    <h1 class="b0000-od-title" id="od-h-8deitq">Ödeme</h1>
 
     <p class="mx-visually-hidden" aria-live="polite" data-od-live></p>
 
@@ -558,13 +562,18 @@
           <div class="b0000-od-card b0000-od-summary">
             <h2 class="b0000-od-ptitle b0000-od-sumtitle" id="od-sum-8deitq">Sipariş özeti</h2>
             <p class="b0000-od-count" data-od-count></p>
-            <ul class="b0000-od-items" data-od-items></ul>
+            <ul class="b0000-od-items" data-od-items data-t-kgift="Hediye" data-t-kfree="Ücretsiz"></ul>
             <dl class="b0000-od-rows">
               <div><dt>Ara toplam</dt><dd data-od-sub></dd></div>
-              <div><dt>Kargo</dt><dd data-od-ship></dd></div>
+              <div class="b0000-od-disc" data-od-disc-row hidden><dt>Kupon indirimi <span class="b0000-od-dcode" data-od-disc-code></span></dt><dd data-od-disc></dd></div>
+              <div class="b0000-od-shiprow"><dt>Kargo <small class="b0000-od-kdetay" data-od-ship-detay data-t-kdetay="{bolge} · {desi} desi" hidden></small></dt><dd data-od-ship></dd></div>
+              <div class="b0000-od-eta" data-od-eta-row hidden><dt><span class="material-symbols-outlined" aria-hidden="true">local_shipping</span><span>Tahmini teslim</span> <small class="b0000-od-etareg" data-od-eta-bolge></small></dt><dd data-od-eta></dd></div>
               <div class="b0000-od-total"><dt>Toplam</dt><dd data-od-total></dd></div>
+              <div class="b0000-od-kdv" data-od-kdv-row data-t-rate="KDV {oran}" hidden><dt>KDV (dahil) <small class="b0000-od-kdvoran" data-od-kdv-oran></small></dt><dd data-od-kdv></dd></div>
             </dl>
+            <p class="b0000-od-kdvnote" data-od-kdv-not hidden>Fiyatlara KDV dahildir; indirimler düşüldükten sonraki tutardan hesaplanır.</p>
             <p class="b0000-od-freenote" data-od-freenote hidden></p>
+            <p class="b0000-od-knote" data-od-knote data-t-knote="Kargo ücreti sepetin toplam desisine ve teslimat bölgesine göre hesaplanır." data-t-kasiri="Ücretsiz kargo {sinir} desiye kadar geçerlidir; bu gönderi {desi} desi." hidden>Kargo ücreti sepetin toplam desisine ve teslimat bölgesine göre hesaplanır.</p>
           </div>
         </aside>
       </div>
@@ -846,6 +855,14 @@
     }
 
     
+    function ltrDugum(metin) {
+      var b = document.createElement("bdi");
+      b.setAttribute("dir", "ltr");
+      b.textContent = metin;
+      return b;
+    }
+
+    
     function sablonYaz(el, sablon, harita) {
       while (el.firstChild) {
         el.removeChild(el.firstChild);
@@ -876,6 +893,22 @@
       var sepet = store.sepet.oku();
       durum.sepet = sepet;
       var h = toplamHesapla(sepet, cfg.ship);
+      
+      var kh = store.kampanya ? store.kampanya.durum(sepet) : null;
+      h.kampanya = kh ? kh.indirim : 0;
+      var kd = store.kupon ? store.kupon.durum(Math.round((h.ara - h.kampanya) * 100) / 100) : null;
+      h.kuponIndirim = kd && kd.gecerli ? kd.indirim : 0;
+      h.indirim = Math.round((h.kampanya + h.kuponIndirim) * 100) / 100;
+      h.kupon = kd && kd.gecerli ? kd.kupon.kod : "";
+      
+      var ks = store.kargo && store.kargo.kural() && sepet.length
+        ? store.kargo.sepet(sepet, { bolge: teslimBolge(), ara: h.ara, esik: cfg.ship ? sayi(cfg.ship.free_over) : undefined })
+        : null;
+      durum.kargo = ks;
+      if (ks) {
+        h.kargo = ks.tutar;
+      }
+      h.toplam = Math.max(0, Math.round((h.ara + h.kargo - h.indirim) * 100) / 100);
       durum.hesap = h;
       q("[data-od-count]").textContent = cogulSec(h.adet, cfg.plural, cfg.lang);
       var liste = q("[data-od-items]");
@@ -917,9 +950,87 @@
         li.appendChild(fy);
         liste.appendChild(li);
       }
+      var hediyeler = kh ? kh.hediyeler : [];
+      for (var hi = 0; hi < hediyeler.length; hi++) {
+        var hli = document.createElement("li");
+        hli.className = "b0000-od-item b0000-od-gift";
+        hli.setAttribute("data-od-gift", hediyeler[hi].id);
+        var hth = document.createElement("span");
+        hth.className = "b0000-od-thumb";
+        var hg = gorselGuvenli(hediyeler[hi].img);
+        if (hg) {
+          var him = document.createElement("img");
+          him.src = hg;
+          him.alt = "";
+          him.loading = "lazy";
+          hth.appendChild(him);
+        } else {
+          var hik = document.createElement("span");
+          hik.className = "material-symbols-outlined";
+          hik.setAttribute("aria-hidden", "true");
+          hik.textContent = "redeem";
+          hth.appendChild(hik);
+        }
+        var had = document.createElement("span");
+        had.className = "b0000-od-iname";
+        var htag = document.createElement("span");
+        htag.className = "b0000-od-gtag";
+        htag.textContent = liste.getAttribute("data-t-kgift") || "";
+        had.appendChild(htag);
+        had.appendChild(document.createTextNode(store.kampanya.dil(hediyeler[hi].ad, cfg.lang)));
+        var hfy = document.createElement("span");
+        hfy.className = "b0000-od-iprice";
+        hfy.textContent = liste.getAttribute("data-t-kfree") || "";
+        hli.appendChild(hth);
+        hli.appendChild(had);
+        hli.appendChild(hfy);
+        liste.appendChild(hli);
+      }
+      
+      var eskiK = kok.querySelectorAll("[data-od-kamp-row]");
+      for (var ek = 0; ek < eskiK.length; ek++) {
+        eskiK[ek].parentNode.removeChild(eskiK[ek]);
+      }
+      var kRef = q("[data-od-disc-row]") || q("[data-od-ship]").parentNode;
+      var uygulanan = kh ? kh.uygulanan : [];
+      for (var ku = 0; ku < uygulanan.length; ku++) {
+        if (!(uygulanan[ku].indirim > 0)) {
+          continue;
+        }
+        var kRow = document.createElement("div");
+        kRow.className = "b0000-od-disc b0000-od-kline";
+        kRow.setAttribute("data-od-kamp-row", uygulanan[ku].id);
+        var kdt = document.createElement("dt");
+        var kik = document.createElement("span");
+        kik.className = "material-symbols-outlined";
+        kik.setAttribute("aria-hidden", "true");
+        kik.textContent = "local_offer";
+        kdt.appendChild(kik);
+        kdt.appendChild(document.createTextNode(store.kampanya.dil(uygulanan[ku].ad, cfg.lang)));
+        var kdd = document.createElement("dd");
+        var kBdi = paraDugumu(uygulanan[ku].indirim);
+        kBdi.insertBefore(document.createTextNode("\u2212"), kBdi.firstChild);
+        kdd.appendChild(kBdi);
+        kRow.appendChild(kdt);
+        kRow.appendChild(kdd);
+        kRef.parentNode.insertBefore(kRow, kRef);
+      }
       var sub = q("[data-od-sub]");
       sub.textContent = "";
       sub.appendChild(paraDugumu(h.ara));
+      var dRow = q("[data-od-disc-row]");
+      if (dRow) {
+        dRow.hidden = !(h.kuponIndirim > 0);
+        q("[data-od-disc-code]").textContent = h.kupon ? "(" + h.kupon + ")" : "";
+        var dEl = q("[data-od-disc]");
+        dEl.textContent = "";
+        if (h.kuponIndirim > 0) {
+          
+          var dBdi = paraDugumu(h.kuponIndirim);
+          dBdi.insertBefore(document.createTextNode("\u2212"), dBdi.firstChild);
+          dEl.appendChild(dBdi);
+        }
+      }
       var ship = q("[data-od-ship]");
       ship.textContent = "";
       if (h.kargo > 0) {
@@ -927,17 +1038,146 @@
       } else {
         ship.textContent = T.freeText || "";
       }
+      ship.setAttribute("data-od-kargo-tutar", String(h.kargo));
+      var kDetay = q("[data-od-ship-detay]");
+      if (kDetay) {
+        if (ks && !ks.kargosuz) {
+          var kAd = ks.bolgeAd ? (store.kampanya ? store.kampanya.dil(ks.bolgeAd, cfg.lang) : ks.bolge) : ks.bolge;
+          sablonYaz(kDetay, "(" + (kDetay.getAttribute("data-t-kdetay") || "{bolge} · {desi}") + ")", {
+            bolge: document.createTextNode(kAd), desi: ltrDugum(String(ks.ucretDesi))
+          });
+          kDetay.setAttribute("data-od-kargo-bolge", ks.bolge);
+          kDetay.setAttribute("data-od-kargo-desi", String(ks.ucretDesi));
+          kDetay.hidden = false;
+        } else {
+          kDetay.hidden = true;
+        }
+      }
+      var kNot = q("[data-od-knote]");
+      if (kNot) {
+        
+        if (ks && ks.asiriDesi) {
+          sablonYaz(kNot, kNot.getAttribute("data-t-kasiri") || "", { sinir: ltrDugum(String(ks.sinir)), desi: ltrDugum(String(ks.ucretDesi)) });
+        } else {
+          kNot.textContent = kNot.getAttribute("data-t-knote") || "";
+        }
+        kNot.hidden = !(ks && !ks.kargosuz);
+      }
       var top = q("[data-od-total]");
       top.textContent = "";
       top.appendChild(paraDugumu(h.toplam));
-      var kalan = ucretsizKalan(h.ara, cfg.ship);
+      var kalan = ks ? ks.kalan : ucretsizKalan(h.ara, cfg.ship);
       var not = q("[data-od-freenote]");
-      if (kalan > 0 && cfg.ship && cfg.ship.fee > 0) {
+      if (kalan > 0 && (ks ? ks.tarife > 0 : cfg.ship && cfg.ship.fee > 0)) {
         sablonYaz(not, T.freeShipNote, { amount: paraDugumu(kalan) });
         not.hidden = false;
       } else {
         not.hidden = true;
       }
+      
+      kdvCiz(store.kdv && store.kdv.kural() && sepet.length
+        ? store.kdv.sepet(sepet, { kampanya: kh || undefined, kupon: h.kuponIndirim, kargo: h.kargo })
+        : null);
+      teslimCiz(sepet);
+    }
+
+    
+    function kdvYuzde(n) {
+      return store && store.kdv ? store.kdv.yuzde(n, cfg.lang) : String(n) + "%";
+    }
+    function kdvCiz(r) {
+      var satir = q("[data-od-kdv-row]");
+      if (!satir) {
+        return;
+      }
+      var eski = kok.querySelectorAll("[data-od-kdv-rate]");
+      for (var e = 0; e < eski.length; e++) {
+        eski[e].parentNode.removeChild(eski[e]);
+      }
+      var not = q("[data-od-kdv-not]");
+      var goster = !!(r && r.kdv > 0);
+      satir.hidden = !goster;
+      if (not) {
+        not.hidden = !goster;
+      }
+      durum.kdv = goster ? r : null;
+      if (!goster) {
+        satir.removeAttribute("data-od-kdv-tutar");
+        return;
+      }
+      var dd = q("[data-od-kdv]");
+      dd.textContent = "";
+      dd.appendChild(paraDugumu(r.kdv));
+      satir.setAttribute("data-od-kdv-tutar", String(r.kdv));
+      var oz = [];
+      for (var i = 0; i < r.oranlar.length; i++) {
+        oz.push(r.oranlar[i].oran + ":" + r.oranlar[i].kdv);
+      }
+      satir.setAttribute("data-od-kdv-oranlar", oz.join(","));
+      var oranEl = q("[data-od-kdv-oran]");
+      if (r.oranlar.length === 1) {
+        sablonYaz(oranEl, "({oran})", { oran: ltrDugum(kdvYuzde(r.oranlar[0].oran)) });
+        return;
+      }
+      sablonYaz(oranEl, "", {});
+      var ref = satir;
+      for (var j = 0; j < r.oranlar.length; j++) {
+        var div = document.createElement("div");
+        div.className = "b0000-od-kdvrate";
+        div.setAttribute("data-od-kdv-rate", String(r.oranlar[j].oran));
+        var dt = document.createElement("dt");
+        sablonYaz(dt, satir.getAttribute("data-t-rate") || "{oran}", { oran: ltrDugum(kdvYuzde(r.oranlar[j].oran)) });
+        var odd = document.createElement("dd");
+        odd.appendChild(paraDugumu(r.oranlar[j].kdv));
+        div.appendChild(dt);
+        div.appendChild(odd);
+        ref.parentNode.insertBefore(div, ref.nextSibling);
+        ref = div;
+      }
+    }
+
+    
+    function teslimBolge() {
+      var TS = store && store.teslim;
+      if (!TS) {
+        return "";
+      }
+      var el = alanEl("sehir");
+      var il = el ? String(el.value || "").trim() : "";
+      return (il && TS.ilBolge(il)) || TS.bolge();
+    }
+
+    function tarihDugumu(kod) {
+      var b = document.createElement("bdi");
+      b.setAttribute("dir", "ltr");
+      b.textContent = store.teslim.bicim(kod, cfg.lang);
+      return b;
+    }
+
+    function teslimCiz(sepet) {
+      var satir = q("[data-od-eta-row]");
+      if (!satir || !store) {
+        return;
+      }
+      var TS = store.teslim;
+      var r = TS && TS.kural() && sepet.length ? TS.sepet(sepet, { bolge: teslimBolge() }) : null;
+      durum.teslim = r;
+      if (!r) {
+        satir.hidden = true;
+        return;
+      }
+      var dd = q("[data-od-eta]");
+      while (dd.firstChild) {
+        dd.removeChild(dd.firstChild);
+      }
+      dd.appendChild(tarihDugumu(r.min));
+      if (r.max !== r.min) {
+        dd.appendChild(document.createTextNode(" – "));
+        dd.appendChild(tarihDugumu(r.max));
+      }
+      dd.setAttribute("data-od-eta-aralik", r.min + "/" + r.max);
+      q("[data-od-eta-bolge]").textContent = "(" + (store.kampanya ? store.kampanya.dil(r.bolgeAd, cfg.lang) : r.bolge) + ")";
+      satir.hidden = false;
     }
 
     
@@ -1140,6 +1380,10 @@
         demo: true,
         odeme: durum.yontem,
         kargo: durum.hesap ? durum.hesap.kargo : 0,
+        indirim: durum.hesap ? durum.hesap.indirim : 0,
+        dil: cfg.lang,
+        teslimBolge: durum.teslim ? durum.teslim.bolge : (durum.kargo ? durum.kargo.bolge : undefined),
+        kargoEsik: cfg.ship ? sayi(cfg.ship.free_over) : undefined,
         ad_soyad: b.ad,
         email: b.email,
         telefon: b.telefon,
@@ -1270,6 +1514,22 @@
 
     function olaylariBagla() {
       var f1 = q('[data-od-panel="1"]');
+      
+      var ilEl = alanEl("sehir");
+      if (ilEl) {
+        ilEl.addEventListener("input", function () {
+          
+          if (store && store.sepet.oku().length && !durum.bitti) {
+            ozetCiz();
+          }
+        });
+        ilEl.addEventListener("change", function () {
+          var b = store && store.teslim && ilEl.value ? store.teslim.ilBolge(ilEl.value) : "";
+          if (b) {
+            store.teslim.bolgeSec(b, "odeme");
+          }
+        });
+      }
       f1.addEventListener("submit", function (ev) {
         ev.preventDefault();
         var v = adimBirDogrula();
@@ -1392,6 +1652,27 @@
       }
       ozetCiz();
       goster("uygulama");
+      
+      if (S.teslim) {
+        S.teslim.abone(function () {
+          if (!durum.bitti && !durum.mesgul && S.sepet.oku().length) {
+            ozetCiz();
+          }
+        });
+        setInterval(function () {
+          if (!durum.bitti && S.sepet.oku().length) {
+            teslimCiz(S.sepet.oku());
+          }
+        }, 30000);
+      }
+      
+      if (S.kdv) {
+        S.kdv.abone(function () {
+          if (!durum.bitti && !durum.mesgul && S.sepet.oku().length) {
+            ozetCiz();
+          }
+        });
+      }
       S.sepet.abone(function () {
         if (durum.bitti || durum.mesgul) {
           return;
@@ -1468,7 +1749,7 @@
 
 
 
-<nav class="f0000-efoot__bar" aria-label="Hızlı erişim"><button type="button" class="f0000-efoot__bar-dil" aria-haspopup="dialog" aria-expanded="false"><span class="material-symbols-outlined" aria-hidden="true">language</span>Dil · TR</button></nav><div class="f0000-efoot__sheet" hidden><div class="f0000-efoot__sheet-ic" role="dialog" aria-modal="true" aria-label="Dil"><div class="f0000-efoot__sheet-ust"><strong>Dil</strong><button type="button" class="f0000-efoot__sheet-kapat" aria-label="Kapat"><span class="material-symbols-outlined" aria-hidden="true">close</span></button></div><div class="f0000-efoot__sheet-liste"><ul><li class="wm-lang-item wm-lang-active"><a href="/tr/odeme/" hreflang="tr" lang="tr" aria-current="true">TR</a></li><li class="wm-lang-item"><a href="/en/odeme/" hreflang="en" lang="en">EN</a></li><li class="wm-lang-item"><a href="/ar/odeme/" hreflang="ar" lang="ar">AR</a></li></ul></div></div></div><script>(function(){var b=document.querySelector(".f0000-efoot__bar-dil"),sh=document.querySelector(".f0000-efoot__sheet");if(!b||!sh){return;}function kapa(){sh.hidden=true;b.setAttribute("aria-expanded","false");b.focus();}b.addEventListener("click",function(){var ic=sh.querySelector(".f0000-efoot__sheet-liste");if(ic&&!ic.firstChild){var kaynak=document.querySelector(".wm-langbar ul")||document.querySelector("[class*=langs]");if(kaynak){var kopya=kaynak.cloneNode(true);ic.appendChild(kopya);}else{var linkler=document.querySelectorAll("a[hreflang]");var ul=document.createElement("ul");for(var i=0;i<linkler.length;i++){if(sh.contains(linkler[i])){continue;}var li=document.createElement("li");li.appendChild(linkler[i].cloneNode(true));ul.appendChild(li);}if(ul.firstChild){ic.appendChild(ul);}else{b.hidden=true;return;}}}var ac=sh.hidden;sh.hidden=!ac;b.setAttribute("aria-expanded",ac?"true":"false");if(ac){var k=sh.querySelector(".f0000-efoot__sheet-kapat");if(k){k.focus();}}});sh.addEventListener("click",function(e){if(e.target===sh||(e.target.closest&&e.target.closest(".f0000-efoot__sheet-kapat"))){kapa();}});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!sh.hidden){kapa();}});})();</script><div id="sw2Root" class="sw2-widget" data-sw2-count="0">
+<nav class="f0000-efoot__bar" aria-label="Hızlı erişim"><button type="button" class="f0000-efoot__bar-dil" aria-haspopup="dialog" aria-expanded="false"><span class="material-symbols-outlined" aria-hidden="true">language</span>Dil · TR</button></nav><div class="f0000-efoot__sheet" hidden><div class="f0000-efoot__sheet-ic" role="dialog" aria-modal="true" aria-label="Dil"><div class="f0000-efoot__sheet-ust"><strong>Dil</strong><button type="button" class="f0000-efoot__sheet-kapat" aria-label="Kapat"><span class="material-symbols-outlined" aria-hidden="true">close</span></button></div><div class="f0000-efoot__sheet-liste"><ul><li class="wm-lang-item wm-lang-active"><a href="/tr/odeme/" hreflang="tr" lang="tr" aria-current="true">TR</a></li><li class="wm-lang-item"><a href="/en/odeme/" hreflang="en" lang="en">EN</a></li><li class="wm-lang-item"><a href="/ar/odeme/" hreflang="ar" lang="ar">AR</a></li></ul></div></div></div><script>(function(){var b=document.querySelector(".f0000-efoot__bar-dil"),sh=document.querySelector(".f0000-efoot__sheet");if(!b||!sh){return;}function kapa(){sh.hidden=true;b.setAttribute("aria-expanded","false");b.focus();}b.addEventListener("click",function(){var ic=sh.querySelector(".f0000-efoot__sheet-liste");if(ic&&!ic.firstChild){var kaynak=document.querySelector(".wm-langbar ul")||document.querySelector("[class*=langs]");if(kaynak){var kopya=kaynak.cloneNode(true);ic.appendChild(kopya);}else{var linkler=document.querySelectorAll("a[hreflang]");var ul=document.createElement("ul");for(var i=0;i<linkler.length;i++){if(sh.contains(linkler[i])){continue;}var li=document.createElement("li");li.appendChild(linkler[i].cloneNode(true));ul.appendChild(li);}if(ul.firstChild){ic.appendChild(ul);}else{b.hidden=true;return;}}}var ac=sh.hidden;sh.hidden=!ac;b.setAttribute("aria-expanded",ac?"true":"false");if(ac){var k=sh.querySelector(".f0000-efoot__sheet-kapat");if(k){k.focus();}}});sh.addEventListener("click",function(e){if(e.target===sh||(e.target.closest&&e.target.closest(".f0000-efoot__sheet-kapat"))){kapa();}});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!sh.hidden){kapa();}});})();</script><div id="sw2Root" class="sw2-widget" data-cart-url="/tr/sepetim/" data-sw2-count="0">
   <button type="button" class="sw2-trigger" aria-haspopup="true" aria-expanded="false" aria-label="Sepetim">
     <span class="sw2-icon" aria-hidden="true">
       <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -1537,21 +1818,475 @@
   </div>
 
   
-</div><div class="f0002-quickroot"><nav class="f0002-quickwrap" aria-label="Hizli erisim"><div class="f0002-quickinner"><a class="f0002-quickpill" href="/tr/sepetim/" title="Sepetim"><span class="material-symbols-outlined f0002-quickicon">shopping_cart</span><span class="f0002-quicklabel">Sepetim</span></a><a class="f0002-quickpill" href="/tr/iletisim/" title="Destek"><span class="material-symbols-outlined f0002-quickicon">support_agent</span><span class="f0002-quicklabel">Destek</span></a></div></nav></div>
+</div>
+<script>
+
+
+(function () {
+  var WIDGET_ID = "sw2Root";
+  var STORAGE_KEY = "mxCartV1";
+  var BOOT_MAX_RETRY = 40;
+  var BOOT_RETRY_MS = 50;
+  var bootAttempt = 0;
+
+  
+  function mxEscapeHtml(value) {
+    var str = value === undefined || value === null ? "" : String(value);
+    return str
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  
+  
+  function sanitizeItem(rawItem) {
+    if (!rawItem || typeof rawItem !== "object") return null;
+    var id = rawItem.id !== undefined ? String(rawItem.id) : "";
+    if (!id) return null;
+    var qty = parseFloat(rawItem.qty);
+    if (isNaN(qty) || !isFinite(qty) || qty <= 0) qty = 1;
+    var unit = parseFloat(
+      rawItem.unitPrice !== undefined ? rawItem.unitPrice : rawItem.price
+    );
+    if (isNaN(unit) || !isFinite(unit) || unit < 0) unit = 0;
+    return {
+      id: id,
+      sku: rawItem.sku ? String(rawItem.sku) : "",
+      name: rawItem.name ? String(rawItem.name) : "",
+      qty: qty,
+      unitPrice: unit,
+      img: rawItem.img ? String(rawItem.img) : "",
+      url: rawItem.url ? String(rawItem.url) : ""
+    };
+  }
+
+  function readCart() {
+    var raw = null;
+    var parsed = null;
+    var items = [];
+    var i;
+    var clean;
+
+    try {
+      raw = window.localStorage.getItem(STORAGE_KEY);
+    } catch (readErr) {
+      raw = null;
+    }
+
+    if (!raw) {
+      return [];
+    }
+
+    try {
+      parsed = JSON.parse(raw);
+    } catch (parseErr) {
+      return [];
+    }
+
+    
+    if (parsed && parsed.v === 1 && parsed.items && parsed.items.length !== undefined) {
+      for (i = 0; i < parsed.items.length; i = i + 1) {
+        clean = sanitizeItem(parsed.items[i]);
+        if (clean) items.push(clean);
+      }
+      return items;
+    }
+    if (parsed && parsed.length !== undefined) {
+      for (i = 0; i < parsed.length; i = i + 1) {
+        clean = sanitizeItem(parsed[i]);
+        if (clean) items.push(clean);
+      }
+      return items;
+    }
+    return [];
+  }
+
+  function writeCart(items) {
+    var payload = { v: 1, items: items || [] };
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+    } catch (writeErr) {
+      
+    }
+  }
+
+  function findItemIndex(items, id) {
+    var i;
+    for (i = 0; i < items.length; i = i + 1) {
+      if (items[i] && items[i].id === id) {
+        return i;
+      }
+    }
+    return -1;
+  }
+
+  function calcTotal(items) {
+    var total = 0;
+    var i;
+    var unit;
+    var qty;
+    for (i = 0; i < items.length; i = i + 1) {
+      unit = items[i] && items[i].unitPrice ? items[i].unitPrice : 0;
+      qty = items[i] && items[i].qty ? items[i].qty : 0;
+      total = total + unit * qty;
+    }
+    return total;
+  }
+
+  
+  function addItem(id, name, priceOrOpts, qty) {
+    var items = readCart();
+    var idx = findItemIndex(items, id);
+    var opts = {};
+    var addQty = 1;
+    var unitPrice = 0;
+    var safeName = name || "";
+
+    if (priceOrOpts && typeof priceOrOpts === "object") {
+      opts = priceOrOpts;
+      addQty = opts.qty && opts.qty > 0 ? opts.qty : 1;
+      if (opts.catalogPrice !== undefined) {
+        unitPrice = parseFloat(opts.catalogPrice);
+      } else if (opts.unitPrice !== undefined) {
+        unitPrice = parseFloat(opts.unitPrice);
+      } else if (opts.trustPrice === true && opts.price !== undefined) {
+        unitPrice = parseFloat(opts.price);
+      } else {
+        unitPrice = 0;
+      }
+      if (opts.name) safeName = opts.name;
+      if (opts.id) id = opts.id;
+    } else {
+      addQty = qty && qty > 0 ? qty : 1;
+      
+      unitPrice = 0;
+      if (arguments.length >= 3 && typeof priceOrOpts === "number" && false) {
+        unitPrice = priceOrOpts;
+      }
+    }
+    if (isNaN(unitPrice) || !isFinite(unitPrice) || unitPrice < 0) unitPrice = 0;
+
+    if (idx === -1) {
+      items.push({
+        id: String(id),
+        name: String(safeName || ""),
+        qty: addQty,
+        unitPrice: unitPrice,
+        sku: opts.sku ? String(opts.sku) : "",
+        img: opts.img ? String(opts.img) : "",
+        url: opts.url ? String(opts.url) : ""
+      });
+    } else {
+      items[idx].qty = items[idx].qty + addQty;
+      
+      if (unitPrice > 0 && (opts.catalogPrice !== undefined || opts.unitPrice !== undefined)) {
+        items[idx].unitPrice = unitPrice;
+      }
+    }
+
+    writeCart(items);
+    render();
+  }
+
+  function removeItem(id) {
+    var items = readCart();
+    var idx = findItemIndex(items, id);
+
+    if (idx !== -1) {
+      items.splice(idx, 1);
+      writeCart(items);
+      render();
+    }
+  }
+
+  function changeQty(id, delta) {
+    var items = readCart();
+    var idx = findItemIndex(items, id);
+
+    if (idx === -1) {
+      return;
+    }
+
+    items[idx].qty = items[idx].qty + delta;
+
+    if (items[idx].qty <= 0) {
+      items.splice(idx, 1);
+    }
+
+    writeCart(items);
+    render();
+  }
+
+  function clearCart() {
+    writeCart([]);
+    render();
+  }
+
+  
+  function buildRowNode(root, item) {
+    var tpl = root.querySelector("[data-sw2-item-template]");
+    var node;
+    var nameEl;
+    var priceEl;
+    var qtyEl;
+    var minusBtn;
+    var plusBtn;
+    var removeBtn;
+    var imgEl;
+    var lineTotal;
+
+    if (tpl && tpl.content) {
+      node = tpl.content.firstElementChild.cloneNode(true);
+    } else {
+      node = document.createElement("li");
+      node.className = "sw2-item";
+      node.setAttribute("data-sw2-item", "");
+      node.innerHTML = "";
+      nameEl = document.createElement("span");
+      nameEl.setAttribute("data-sw2-item-name", "");
+      priceEl = document.createElement("span");
+      priceEl.setAttribute("data-sw2-item-price", "");
+      qtyEl = document.createElement("span");
+      qtyEl.setAttribute("data-sw2-qty-value", "");
+      minusBtn = document.createElement("button");
+      minusBtn.setAttribute("data-sw2-qty-minus", "");
+      plusBtn = document.createElement("button");
+      plusBtn.setAttribute("data-sw2-qty-plus", "");
+      removeBtn = document.createElement("button");
+      removeBtn.setAttribute("data-sw2-item-remove", "");
+      node.appendChild(nameEl);
+      node.appendChild(priceEl);
+      node.appendChild(minusBtn);
+      node.appendChild(qtyEl);
+      node.appendChild(plusBtn);
+      node.appendChild(removeBtn);
+    }
+
+    node.setAttribute("data-sw2-id", String(item.id));
+    nameEl = node.querySelector("[data-sw2-item-name]");
+    priceEl = node.querySelector("[data-sw2-item-price]");
+    qtyEl = node.querySelector("[data-sw2-qty-value]");
+    minusBtn = node.querySelector("[data-sw2-qty-minus]");
+    plusBtn = node.querySelector("[data-sw2-qty-plus]");
+    removeBtn = node.querySelector("[data-sw2-item-remove]");
+    imgEl = node.querySelector("[data-sw2-item-img]");
+
+    if (nameEl) nameEl.textContent = item.name ? String(item.name) : "";
+    lineTotal = (item.unitPrice || 0) * (item.qty || 0);
+    if (priceEl) priceEl.textContent = String(lineTotal);
+    if (qtyEl) qtyEl.textContent = String(item.qty || 0);
+    if (imgEl && item.img) {
+      imgEl.setAttribute("data-sw2-img-src", String(item.img).replace(/[<>"']/g, ""));
+    }
+    if (minusBtn) {
+      minusBtn.onclick = function () { changeQty(item.id, -1); };
+    }
+    if (plusBtn) {
+      plusBtn.onclick = function () { changeQty(item.id, 1); };
+    }
+    if (removeBtn) {
+      removeBtn.onclick = function () { removeItem(item.id); };
+    }
+    return node;
+  }
+
+  function setOpen(root, open) {
+    var dropdown = root.querySelector("[data-sw2-dropdown]");
+    var overlay = root.querySelector("[data-sw2-overlay]");
+    var trigger = root.querySelector(".sw2-trigger");
+    if (dropdown) {
+      if (open) dropdown.removeAttribute("hidden");
+      else dropdown.setAttribute("hidden", "");
+    }
+    if (overlay) {
+      if (open) overlay.removeAttribute("hidden");
+      else overlay.setAttribute("hidden", "");
+    }
+    if (trigger) trigger.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
+  function render() {
+    var root = document.getElementById(WIDGET_ID);
+    if (!root) return;
+
+    var items = readCart();
+    var listEl = root.querySelector("[data-sw2-list]");
+    var emptyEl = root.querySelector("[data-sw2-empty]");
+    var totalEl = root.querySelector("[data-sw2-total-value]");
+    var badgeEl = root.querySelector("[data-sw2-badge]");
+    var countQty = 0;
+    var i;
+
+    for (i = 0; i < items.length; i = i + 1) {
+      countQty = countQty + (items[i].qty || 0);
+    }
+    root.setAttribute("data-sw2-count", String(countQty));
+
+    if (!listEl) return;
+
+    while (listEl.firstChild) {
+      listEl.removeChild(listEl.firstChild);
+    }
+
+    if (items.length === 0) {
+      if (emptyEl) emptyEl.removeAttribute("hidden");
+      listEl.setAttribute("hidden", "");
+    } else {
+      if (emptyEl) emptyEl.setAttribute("hidden", "");
+      listEl.removeAttribute("hidden");
+      for (i = 0; i < items.length; i = i + 1) {
+        listEl.appendChild(buildRowNode(root, items[i]));
+      }
+    }
+
+    if (totalEl) totalEl.textContent = String(calcTotal(items));
+    if (badgeEl) badgeEl.textContent = String(countQty);
+  }
+
+
+  function sw2OnKeydown(ev) {
+    var root = document.getElementById(WIDGET_ID);
+    var key = ev.key || ev.keyCode;
+    if (!root) return;
+    if (key !== "Escape" && key !== "Esc" && key !== 27) return;
+    var dropdown = root.querySelector("[data-sw2-dropdown]");
+    if (dropdown && !dropdown.hasAttribute("hidden")) setOpen(root, false);
+  }
+  document.addEventListener("keydown", sw2OnKeydown, false);
+  function bindEvents(root) {
+    var trigger = root.querySelector(".sw2-trigger");
+    var closeBtn = root.querySelector("[data-sw2-close]");
+    var overlay = root.querySelector("[data-sw2-overlay]");
+    var checkout = root.querySelector("[data-sw2-checkout]");
+    var dropdown = root.querySelector("[data-sw2-dropdown]");
+
+    function toggle() {
+      var open = dropdown && !dropdown.hasAttribute("hidden");
+      setOpen(root, !open);
+    }
+
+    if (trigger) trigger.onclick = function () { toggle(); };
+    if (closeBtn) closeBtn.onclick = function () { setOpen(root, false); };
+    if (overlay) overlay.onclick = function () { setOpen(root, false); };
+    if (checkout) {
+      checkout.onclick = function () {
+        var url = "sepetim";
+        try {
+          if (root.getAttribute("data-cart-url")) url = root.getAttribute("data-cart-url");
+        } catch (eUrl) {}
+        
+        var yol = String(url);
+        if (yol.charAt(0) !== "/") {
+          var dil = (document.documentElement.getAttribute("lang") || "").split("-")[0].toLowerCase();
+          yol = (dil ? "/" + dil : "") + "/" + yol.replace(/^\/+/, "").replace(/\/+$/, "") + "/";
+        }
+        window.location.href = yol;
+      };
+    }
+  }
+
+  
+  function onStorageEvent(evt) {
+    if (evt && evt.key === STORAGE_KEY) {
+      render();
+    }
+  }
+
+  
+  function bootWidget() {
+    var root = document.getElementById(WIDGET_ID);
+
+    if (!root) {
+      bootAttempt = bootAttempt + 1;
+      if (bootAttempt < BOOT_MAX_RETRY) {
+        setTimeout(bootWidget, BOOT_RETRY_MS);
+      }
+      return;
+    }
+
+    bindEvents(root);
+    render();
+    window.addEventListener("storage", onStorageEvent);
+  }
+
+  window.sw2AddItem = addItem;
+  window.sw2RemoveItem = removeItem;
+  window.sw2ClearCart = clearCart;
+
+  
+  window.mxCartAdd = function (payload) {
+    if (!payload || typeof payload !== "object") return readCart();
+    addItem(payload.id, payload.name, {
+      catalogPrice: payload.catalogPrice,
+      unitPrice: payload.unitPrice,
+      trustPrice: payload.trustPrice === true,
+      price: payload.price,
+      qty: payload.qty,
+      sku: payload.sku,
+      img: payload.img,
+      url: payload.url,
+      name: payload.name,
+      id: payload.id
+    });
+    return readCart();
+  };
+  window.mxCartList = function () { return readCart(); };
+  window.mxCartCount = function () {
+    var items = readCart();
+    var n = 0;
+    var i;
+    for (i = 0; i < items.length; i = i + 1) n = n + (items[i].qty || 0);
+    return n;
+  };
+  window.mxCartTotal = function () { return calcTotal(readCart()); };
+  window.mxCartSetQty = function (id, qty) {
+    var items = readCart();
+    var idx = findItemIndex(items, id);
+    if (idx === -1) return readCart();
+    if (qty <= 0) {
+      items.splice(idx, 1);
+    } else {
+      items[idx].qty = qty;
+    }
+    writeCart(items);
+    render();
+    return items;
+  };
+  window.mxCartRemove = function (id) {
+    removeItem(id);
+    return readCart();
+  };
+  window.mxCartClear = function () {
+    clearCart();
+    return [];
+  };
+  window.addToCart = window.mxCartAdd;
+
+  if (document.readyState === "loading") {
+    setTimeout(bootWidget, 0);
+  } else {
+    bootWidget();
+  }
+})();
+</script>
+<div class="f0002-quickroot"><nav class="f0002-quickwrap" aria-label="Hizli erisim"><div class="f0002-quickinner"><a class="f0002-quickpill" href="/tr/sepetim/" title="Sepetim"><span class="material-symbols-outlined f0002-quickicon">shopping_cart</span><span class="f0002-quicklabel">Sepetim</span></a><a class="f0002-quickpill" href="/tr/iletisim/" title="Destek"><span class="material-symbols-outlined f0002-quickicon">support_agent</span><span class="f0002-quicklabel">Destek</span></a></div></nav></div>
 
 <div class="f0003-dk" role="contentinfo" aria-label="Demo bilgisi">
   <p class="f0003-dk-text">Bu demo <bdi class="f0003-dk-brand" dir="ltr">Webyapar</bdi> tarafından hazırlanmıştır — <a class="f0003-dk-cta" href="https://webyapar.com/temalar#moda-3" target="_blank" rel="noopener noreferrer"><span>Bu temayı iste</span><span class="mx-visually-hidden"> (yeni sekmede açılır)</span><span class="material-symbols-outlined mx-flip f0003-dk-arrow" aria-hidden="true">arrow_forward</span></a></p>
 </div>
 
-<nav class="wm-yasal" aria-label="Kurumsal ve Yasal" style="box-sizing:border-box;width:100%;max-width:100%;padding:12px 16px;background:var(--mx-site-bg, #F8F9F3);color:var(--mx-site-text, #111111);display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:center;text-align:center;overflow-wrap:anywhere"><strong style="color:var(--mx-site-text, #111111)">Kurumsal ve Yasal</strong><a href="/tr/misyon/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Misyon</a><a href="/tr/vizyon/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Vizyon</a><a href="/tr/kalitepolitikamiz/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Kalite Politikamız</a><a href="/tr/cerez-politikasi/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Çerez Politikası</a></nav></div>
+<nav class="wm-yasal" aria-label="Kurumsal ve Yasal" style="box-sizing:border-box;width:100%;max-width:100%;padding:12px 16px;background:var(--mx-site-bg, #F8F9F3);color:var(--mx-site-text, #111111);display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:center;text-align:center;overflow-wrap:anywhere"><strong style="color:var(--mx-site-text, #111111)">Kurumsal ve Yasal</strong><a href="/tr/misyon/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Misyon</a><a href="/tr/vizyon/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Vizyon</a><a href="/tr/kalitepolitikamiz/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Kalite Politikamız</a><a href="/tr/cerez-politikasi/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Çerez Politikası</a><a href="#" role="button" class="wm-cerez-tercih" data-mx-cerez-tercih style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Çerez Tercihleri</a></nav></div>
 
   
 
   <script defer src="/src/swiper-bundle.min.js"></script>
-  <script defer src="/src/mx-ui.js?v=n4v42"></script>
-  <script defer src="/src/mx-store.js?v=n4v42"></script>
-  <script defer type="text/javascript" src="/src/js.js?v=n4v42"></script>
-  <script defer src="/src/cookie.js?v=n4v42"></script>
+  <script defer src="/src/mx-ui.js?v=7c1713d5"></script>
+  <script defer src="/src/mx-store.js?v=f12466fe"></script>
+  <script defer type="text/javascript" src="/src/js.js?v=b2eba89f"></script>
+  <script defer src="/src/cookie.js?v=2d1346e5"></script>
 
 </body>
 
