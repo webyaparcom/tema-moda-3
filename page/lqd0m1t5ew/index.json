@@ -39,7 +39,7 @@
     "ar": "معطف صوف"
   },
   "date": "2026-11-05T23:18:18.356Z",
-  "update": "2026-11-12T07:36:35.291Z",
+  "update": "2026-12-03T21:51:25.775Z",
   "desc": {
     "kumas": {
       "tr": "%70 yün, %30 polyester",
@@ -58,5 +58,6 @@
   "stock_status": "in_stock",
   "image": "/img/moda-urun-palto.webp",
   "badges": [],
-  "sku": "yun-palto"
+  "sku": "yun-palto",
+  "bedenTablosu": "ust"
 }

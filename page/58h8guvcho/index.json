@@ -39,7 +39,7 @@
     "ar": "جاكيت دنيم"
   },
   "date": "2026-11-05T23:18:18.349Z",
-  "update": "2026-11-12T07:36:35.285Z",
+  "update": "2026-12-03T21:51:25.769Z",
   "desc": {
     "kumas": {
       "tr": "%100 pamuk",
@@ -58,5 +58,6 @@
   "stock_status": "in_stock",
   "image": "/img/moda-urun-ceket.webp",
   "badges": [],
-  "sku": "denim-ceket"
+  "sku": "denim-ceket",
+  "bedenTablosu": "ust"
 }

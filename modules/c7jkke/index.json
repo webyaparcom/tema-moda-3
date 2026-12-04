@@ -1,0 +1,106 @@
+{
+  "name": "Beden Tablosu",
+  "description": "E-ticaret urun detay (PDP) beden tablosu. Urun tipine gore (ust giyim / alt giyim / elbise) S-M-L-XL olcu tablosu: beden + TR/EU numara + gogus/bel/basen/ic bacak/kol boyu (cm), cm/inc birim anahtari, «Bedenimi bul» olcu girisi (onerilen satiri vurgular), «Nasil olculur?» rehberi. Tip urun detayindaki bedenTablosu alanindan (\"ust\" | [\"ust\",\"alt\"] | ozel tablo nesnesi), beden araligi desc.beden'den (ör. \"XS – L\") okunur; bedensiz urunde (aksesuar, hizmet) modul gizlenir. Ticimax beden tablosu karsiligi (parite #7).",
+  "version": "1.0.0",
+  "icon": "straighten",
+  "category": "e-commerce",
+  "tags": ["eticaret", "moda", "giyim", "beden", "olcu", "pdp"],
+  "desing": {
+    "max": "1200px",
+    "color": "#222222",
+    "mutedcolor": "#5f5f5f",
+    "bgcolor": "#ffffff",
+    "surfacecolor": "#f6f5f2",
+    "bordercolor": "#e3e0da",
+    "activecolor": "#9c4a3c",
+    "activebg": "#f6ebe8",
+    "activetext": "#ffffff",
+    "varsayilanBirim": "cm",
+    "birimAnahtari": true,
+    "bedenAraligi": true,
+    "bedenBul": true,
+    "gorunum": "bolum",
+    "title": { "tr": "Beden tablosu", "en": "Size chart", "ar": "جدول المقاسات" },
+    "description": { "tr": "Ölçüler vücut ölçüsüdür. İki beden arasında kalırsanız rahat kalıp için büyük bedeni seçin.", "en": "Measurements are body measurements. If you are between two sizes, choose the larger one for a relaxed fit.", "ar": "القياسات هي قياسات الجسم. إذا كنت بين مقاسين فاختر المقاس الأكبر للحصول على قصّة مريحة." },
+    "openText": { "tr": "Beden tablosunu göster", "en": "Show size chart", "ar": "عرض جدول المقاسات" },
+    "sizeCol": { "tr": "Beden", "en": "Size", "ar": "المقاس" },
+    "tabsLabel": { "tr": "Ürün tipi", "en": "Garment type", "ar": "نوع القطعة" },
+    "unitLabel": { "tr": "Ölçü birimi", "en": "Unit", "ar": "وحدة القياس" },
+    "cmText": { "tr": "cm", "en": "cm", "ar": "سم" },
+    "inText": { "tr": "inç", "en": "in", "ar": "إنش" },
+    "rangeText": { "tr": "Bu üründe bulunan bedenler:", "en": "Sizes available for this product:", "ar": "المقاسات المتوفرة لهذا المنتج:" },
+    "scrollLabel": { "tr": "Beden tablosu, yatay kaydırılabilir", "en": "Size chart, scrolls horizontally", "ar": "جدول المقاسات، قابل للتمرير أفقيًا" },
+    "finderTitle": { "tr": "Bedenimi bul", "en": "Find my size", "ar": "اعثر على مقاسي" },
+    "finderLabel": { "tr": "Ölçünüz", "en": "Your measurement", "ar": "قياسك" },
+    "finderBtn": { "tr": "Bedeni öner", "en": "Suggest size", "ar": "اقترح المقاس" },
+    "finderResult": { "tr": "Önerilen beden:", "en": "Suggested size:", "ar": "المقاس المقترح:" },
+    "finderNone": { "tr": "Bu ölçü tablonun dışında; mağazamıza danışın.", "en": "This measurement is outside the chart; please contact us.", "ar": "هذا القياس خارج الجدول؛ يرجى التواصل معنا." },
+    "finderEmpty": { "tr": "Lütfen ölçünüzü girin.", "en": "Please enter your measurement.", "ar": "يرجى إدخال قياسك." },
+    "measureTitle": { "tr": "Nasıl ölçülür?", "en": "How to measure", "ar": "كيف تقيس؟" },
+    "note": { "tr": "Ölçüler ±2 cm farklılık gösterebilir. Tadilat için mağazamıza danışabilirsiniz.", "en": "Measurements may vary by ±2 cm. Ask us about alterations.", "ar": "قد تختلف القياسات بمقدار ±2 سم. يمكنك سؤالنا عن التعديلات." }
+  },
+  "data": {
+    "kategoriTip": {},
+    "tablolar": {
+      "ust": {
+        "ad": { "tr": "Üst giyim", "en": "Tops", "ar": "الملابس العلوية" },
+        "bul": "gogus",
+        "olculer": [
+          { "anahtar": "numara", "tip": "metin", "ad": { "tr": "TR / EU", "en": "TR / EU", "ar": "TR / EU" } },
+          { "anahtar": "gogus", "ad": { "tr": "Göğüs", "en": "Chest", "ar": "الصدر" }, "nasil": { "tr": "Mezura koltuk altından, göğsün en geniş yerinden yere paralel geçer.", "en": "Run the tape under the arms around the fullest part of the chest, parallel to the floor.", "ar": "مرّر الشريط تحت الإبطين حول أعرض جزء من الصدر بشكل موازٍ للأرض." } },
+          { "anahtar": "bel", "ad": { "tr": "Bel", "en": "Waist", "ar": "الخصر" }, "nasil": { "tr": "Belin en ince yerinden, mezurayı sıkmadan ölçün.", "en": "Measure around the narrowest part of the waist without pulling the tape tight.", "ar": "قِس حول أنحف جزء من الخصر دون شد الشريط." } },
+          { "anahtar": "kol", "ad": { "tr": "Kol boyu", "en": "Sleeve length", "ar": "طول الكم" }, "nasil": { "tr": "Omuz ucundan bileğe kadar, kol hafif bükülüyken ölçün.", "en": "Measure from the shoulder point to the wrist with the arm slightly bent.", "ar": "قِس من طرف الكتف إلى المعصم والذراع مثنية قليلًا." } }
+        ],
+        "satirlar": [
+          { "beden": "XS", "numara": "34", "gogus": [80, 84], "bel": [64, 68], "kol": 59 },
+          { "beden": "S", "numara": "36", "gogus": [84, 88], "bel": [68, 72], "kol": 60 },
+          { "beden": "M", "numara": "38", "gogus": [88, 94], "bel": [72, 78], "kol": 61 },
+          { "beden": "L", "numara": "40", "gogus": [94, 100], "bel": [78, 84], "kol": 62 },
+          { "beden": "XL", "numara": "42", "gogus": [100, 106], "bel": [84, 90], "kol": 63 },
+          { "beden": "XXL", "numara": "44", "gogus": [106, 112], "bel": [90, 96], "kol": 64 }
+        ]
+      },
+      "alt": {
+        "ad": { "tr": "Alt giyim", "en": "Bottoms", "ar": "الملابس السفلية" },
+        "bul": "bel",
+        "olculer": [
+          { "anahtar": "numara", "tip": "metin", "ad": { "tr": "TR / EU", "en": "TR / EU", "ar": "TR / EU" } },
+          { "anahtar": "bel", "ad": { "tr": "Bel", "en": "Waist", "ar": "الخصر" }, "nasil": { "tr": "Belin en ince yerinden, mezurayı sıkmadan ölçün.", "en": "Measure around the narrowest part of the waist without pulling the tape tight.", "ar": "قِس حول أنحف جزء من الخصر دون شد الشريط." } },
+          { "anahtar": "basen", "ad": { "tr": "Basen", "en": "Hips", "ar": "الورك" }, "nasil": { "tr": "Ayaklar bitişikken kalçanın en geniş yerinden ölçün.", "en": "With feet together, measure around the fullest part of the hips.", "ar": "مع ضم القدمين، قِس حول أعرض جزء من الوركين." } },
+          { "anahtar": "icbacak", "ad": { "tr": "İç bacak", "en": "Inseam", "ar": "طول الساق الداخلي" }, "nasil": { "tr": "Kasıktan ayak bileğine kadar bacağın iç tarafından ölçün.", "en": "Measure along the inside of the leg from the crotch to the ankle.", "ar": "قِس على طول الجانب الداخلي للساق من المنشعب إلى الكاحل." } }
+        ],
+        "satirlar": [
+          { "beden": "XS", "numara": "34", "bel": [62, 66], "basen": [86, 90], "icbacak": 76 },
+          { "beden": "S", "numara": "36", "bel": [66, 70], "basen": [90, 94], "icbacak": 77 },
+          { "beden": "M", "numara": "38", "bel": [70, 76], "basen": [94, 100], "icbacak": 78 },
+          { "beden": "L", "numara": "40", "bel": [76, 82], "basen": [100, 106], "icbacak": 79 },
+          { "beden": "XL", "numara": "42", "bel": [82, 88], "basen": [106, 112], "icbacak": 80 },
+          { "beden": "XXL", "numara": "44", "bel": [88, 94], "basen": [112, 118], "icbacak": 81 }
+        ]
+      },
+      "elbise": {
+        "ad": { "tr": "Elbise", "en": "Dresses", "ar": "الفساتين" },
+        "bul": "gogus",
+        "olculer": [
+          { "anahtar": "numara", "tip": "metin", "ad": { "tr": "TR / EU", "en": "TR / EU", "ar": "TR / EU" } },
+          { "anahtar": "gogus", "ad": { "tr": "Göğüs", "en": "Bust", "ar": "الصدر" }, "nasil": { "tr": "Mezura koltuk altından, göğsün en geniş yerinden yere paralel geçer.", "en": "Run the tape under the arms around the fullest part of the bust, parallel to the floor.", "ar": "مرّر الشريط تحت الإبطين حول أعرض جزء من الصدر بشكل موازٍ للأرض." } },
+          { "anahtar": "bel", "ad": { "tr": "Bel", "en": "Waist", "ar": "الخصر" }, "nasil": { "tr": "Belin en ince yerinden, mezurayı sıkmadan ölçün.", "en": "Measure around the narrowest part of the waist without pulling the tape tight.", "ar": "قِس حول أنحف جزء من الخصر دون شد الشريط." } },
+          { "anahtar": "basen", "ad": { "tr": "Basen", "en": "Hips", "ar": "الورك" }, "nasil": { "tr": "Ayaklar bitişikken kalçanın en geniş yerinden ölçün.", "en": "With feet together, measure around the fullest part of the hips.", "ar": "مع ضم القدمين، قِس حول أعرض جزء من الوركين." } }
+        ],
+        "satirlar": [
+          { "beden": "XS", "numara": "34", "gogus": [80, 84], "bel": [62, 66], "basen": [86, 90] },
+          { "beden": "S", "numara": "36", "gogus": [84, 88], "bel": [66, 70], "basen": [90, 94] },
+          { "beden": "M", "numara": "38", "gogus": [88, 94], "bel": [70, 76], "basen": [94, 100] },
+          { "beden": "L", "numara": "40", "gogus": [94, 100], "bel": [76, 82], "basen": [100, 106] },
+          { "beden": "XL", "numara": "42", "gogus": [100, 106], "bel": [82, 88], "basen": [106, 112] },
+          { "beden": "XXL", "numara": "44", "gogus": [106, 112], "bel": [88, 94], "basen": [112, 118] }
+        ]
+      }
+    }
+  },
+  "veri": {
+    "statik": true,
+    "dinamik": false,
+    "kaynak": "page.bedenTablosu + page.desc.beden / desing/data"
+  }
+}

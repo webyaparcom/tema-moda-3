@@ -39,7 +39,7 @@
     "ar": "طقم صيفي من الكتان (قميص + فستان)"
   },
   "date": "2026-11-05T23:18:18.382Z",
-  "update": "2026-11-12T07:36:35.307Z",
+  "update": "2026-12-03T21:51:25.796Z",
   "desc": {
     "kumas": {
       "tr": "Keten ve viskon",
@@ -60,5 +60,9 @@
   "badges": [
     "new"
   ],
-  "sku": "keten-yaz-kombini"
+  "sku": "keten-yaz-kombini",
+  "bedenTablosu": [
+    "ust",
+    "alt"
+  ]
 }
